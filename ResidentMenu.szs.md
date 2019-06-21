@@ -46,3 +46,4 @@
 | [RdtBtnPvr.bflyt](ResidentMenu-RdtBtnPvr.bflyt) | ResidentMenuButtonPictureviewer |
 | [RdtBtnSet.bflyt](ResidentMenu-RdtBtnSet.bflyt) | ResidentMenuButtonSettings |
 | [RdtBtnShop.bflyt](ResidentMenu-RdtBtnShop.bflyt) | ResidentMenuButtonShop |
+| [RdtIconPromotion.bflyt](ResidentMenu-RdtIconPromotion.bflyt) | ResidentMenuIconPromotion |
