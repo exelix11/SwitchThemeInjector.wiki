@@ -1,12 +1,27 @@
 # ResidentMenu's contents
 - RdtBase.bflyt
-    - [BgNml.bflyt](ResidentMenu-BgNml.bflyt)
+    - [L_BgNml/BgNml.bflyt](ResidentMenu-BgNml.bflyt)
     - N_Root
         - N_GameRoot
-            - [RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)
+            - [N_Icon[00-11]/RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)
                 - N_Tip
                     - [RdtBalloon.bflyt](ResidentMenu-RdtBalloon.bflyt)
-(etc.?)
+            - N_Icon_12
+                - [L_BtnFlc/RdtBtnFullLauncher.bflyt](ResidentMenu-RdtBtnFullLauncher.bflyt)
+        - N_System
+            - [L_BtnNoti/RdtBtnNtf.bflyt](ResidentMenu-RdtBtnNtf.bflyt)
+            - [L_BtnShop/RdtBtnShop.bflyt](ResidentMenu-RdtBtnShop.bflyt)
+            - [L_BtnCtrl/RdtBtnPvr.bflyt](ResidentMenu-RdtBtnPvr.bflyt)
+            - [L_BtnPvr/RdtBtnCtrl.bflyt](ResidentMenu-RdtBtnCtrl.bflyt)
+            - [L_BtnSet/RdtBtnSet.bflyt](ResidentMenu-RdtBtnSet.bflyt)
+            - [L_BtnPow/RdtBtnPow.bflyt](ResidentMenu-RdtBtnPow.bflyt)
+        - [L_ChildLock/RdtBtnChildLock.bflyt](ResidentMenu-RdtBtnChildLock.bflyt)
+        - N_Balloon
+        - N_MyPage
+           - [L_BtnAccount_[00-07]](ResidentMenu-RdtBtnMyPage.bflyt)
+        - [L_Hud/Hud.bflyt](ResidentMenu-Hud.bflyt)
+        - [L_BalloonCtrl/RdtBalloonCtrl.bflyt](ResidentMenu-RdtBalloonCtrl.bflyt)
+
 # The most important files in ResidentMenu
 | Filename | Hypothetical full name |
 |------------------------------|---------------------------------|
