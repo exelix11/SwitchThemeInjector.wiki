@@ -1,7 +1,7 @@
 # The most important files in ResidentMenu
 | Filename | Hypothetical Fullname |
 |------------------------------|---------------------------------|
-| [BatteryConsole.bflyt|BatteryConsole] | BatteryConsole |
+| [[BatteryConsole.bflyt|BatteryConsole]] | BatteryConsole |
 | BgNml.bflyt | BackgroundNormal |
 | Cursor3.bflyt | Cursor3 |
 | GTNumL.bflyt | ??NumberLarge |
