@@ -1,1 +1,1 @@
-Welcome to the SwitchThemeInjector wiki!
+Welcome to the SwitchThemeInjector wiki!f
