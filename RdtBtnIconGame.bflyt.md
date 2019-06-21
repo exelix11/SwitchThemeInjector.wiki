@@ -1,0 +1,12 @@
+# Filetree
+- N_Root
+    - N_Delete
+        - N_DecideKey
+            - N_DecideTouch
+                - P_BtnBase
+                - P_BtnBase
+                - P_BtnBase
+                - P_BtnBase
+                - P_BtnBase
+- N_Tip
+    - [RdtBalloon.bflyt](ResidentMenu-RdtBalloon.bflyt)
