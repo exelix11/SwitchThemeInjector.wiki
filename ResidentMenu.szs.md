@@ -1,6 +1,12 @@
 # ResidentMenu's contents
-- HudSignal 
-    - jp
+- RdtBase.bflyt
+    - [BgNml.bflyt](ResidentMenu-BgNml.bflyt)
+    - N_Root
+        - N_GameRoot
+            - [RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)
+                - N_Tip
+                    - [RdtBalloon.bflyt](ResidentMenu-RdtBalloon.bflyt)
+(etc.?)
 # The most important files in ResidentMenu
 | Filename | Hypothetical full name |
 |------------------------------|---------------------------------|
