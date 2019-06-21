@@ -4,8 +4,6 @@
     - N_Root
         - N_GameRoot
             - [N_Icon[00-11]/RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)
-                - N_Tip
-                    - [RdtBalloon.bflyt](ResidentMenu-RdtBalloon.bflyt)
             - N_Icon_12
                 - [L_BtnFlc/RdtBtnFullLauncher.bflyt](ResidentMenu-RdtBtnFullLauncher.bflyt)
         - N_System
