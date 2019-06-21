@@ -1,3 +1,6 @@
+# ResidentMenu's contents
+- HI
+  -jo
 # The most important files in ResidentMenu
 | Filename | Hypothetical full name |
 |------------------------------|---------------------------------|
