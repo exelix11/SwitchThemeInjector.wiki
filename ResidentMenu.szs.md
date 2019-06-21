@@ -1,24 +1,24 @@
 # ResidentMenu's contents
-- RdtBase.bflyt
-    - [L_BgNml/BgNml.bflyt](ResidentMenu-BgNml.bflyt)
-    - N_Root
-        - N_GameRoot
-            - [N_Icon[00-11]/RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)
-            - N_Icon_12
-                - [L_BtnFlc/RdtBtnFullLauncher.bflyt](ResidentMenu-RdtBtnFullLauncher.bflyt)
-        - N_System
-            - [L_BtnNoti/RdtBtnNtf.bflyt](ResidentMenu-RdtBtnNtf.bflyt)
-            - [L_BtnShop/RdtBtnShop.bflyt](ResidentMenu-RdtBtnShop.bflyt)
-            - [L_BtnCtrl/RdtBtnPvr.bflyt](ResidentMenu-RdtBtnPvr.bflyt)
-            - [L_BtnPvr/RdtBtnCtrl.bflyt](ResidentMenu-RdtBtnCtrl.bflyt)
-            - [L_BtnSet/RdtBtnSet.bflyt](ResidentMenu-RdtBtnSet.bflyt)
-            - [L_BtnPow/RdtBtnPow.bflyt](ResidentMenu-RdtBtnPow.bflyt)
-        - [L_ChildLock/RdtBtnChildLock.bflyt](ResidentMenu-RdtBtnChildLock.bflyt)
-        - N_Balloon
-        - N_MyPage
-           - [L_BtnAccount_[00-07]](ResidentMenu-RdtBtnMyPage.bflyt)
-        - [L_Hud/Hud.bflyt](ResidentMenu-Hud.bflyt)
-        - [L_BalloonCtrl/RdtBalloonCtrl.bflyt](ResidentMenu-RdtBalloonCtrl.bflyt)
+- **RdtBase.bflyt**
+    - **[L_BgNml/BgNml.bflyt](ResidentMenu-BgNml.bflyt)**: `contains the original light/dark background, but the 'exelixbg' panel too after being injected once`
+    - **N_Root**
+        - **N_GameRoot**: contains all items which will be scrolled
+            - **[N_Icon[00-11]/RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)**: `all 12 game icons which make use of the same layout`
+            - **N_Icon_12**
+                - **[L_BtnFlc/RdtBtnFullLauncher.bflyt](ResidentMenu-RdtBtnFullLauncher.bflyt)**: `the 13th icon in the gameroot; the 'all apps' button`
+        - **N_System**: `contains all six system applets`
+            - **[L_BtnNoti/RdtBtnNtf.bflyt](ResidentMenu-RdtBtnNtf.bflyt)**: `the notifications button`
+            - **[L_BtnShop/RdtBtnShop.bflyt](ResidentMenu-RdtBtnShop.bflyt)**: `the eshop button`
+            - **[L_BtnCtrl/RdtBtnPvr.bflyt](ResidentMenu-RdtBtnPvr.bflyt)**: `the album button`
+            - **[L_BtnPvr/RdtBtnCtrl.bflyt](ResidentMenu-RdtBtnCtrl.bflyt)**: `the controllers button`
+            - **[L_BtnSet/RdtBtnSet.bflyt](ResidentMenu-RdtBtnSet.bflyt)**: `the settings button`
+            - **[L_BtnPow/RdtBtnPow.bflyt](ResidentMenu-RdtBtnPow.bflyt)**: `the power button`
+        - **[L_ChildLock/RdtBtnChildLock.bflyt](ResidentMenu-RdtBtnChildLock.bflyt)**: `the childlock button`
+        - _N_Balloon_
+        - **N_MyPage**
+           - **[L_BtnAccount_[00-07]](ResidentMenu-RdtBtnMyPage.bflyt)**: `all usericons which make use of a single layout`
+        - **[L_Hud/Hud.bflyt](ResidentMenu-Hud.bflyt)**: `the hud (clock, network, battery)`
+        - **[L_BalloonCtrl/RdtBalloonCtrl.bflyt](ResidentMenu-RdtBalloonCtrl.bflyt)**: `the balloon which pops up when (dis)connecting a controller`
 
 # The most important files in ResidentMenu
 | Filename | Hypothetical full name |
