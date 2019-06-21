@@ -2,7 +2,7 @@
 - **RdtBase.bflyt**
     - **[L_BgNml/BgNml.bflyt](ResidentMenu-BgNml.bflyt)**: `contains the original light/dark background, but the 'exelixbg' panel too after being injected once`
     - **N_Root**
-        - **N_GameRoot**: contains all items which will be scrolled
+        - **N_GameRoot**: `contains all items which will be scrolled`
             - **[N_Icon[00-11]/RdtBtnIconGame.bflyt](ResidentMenu-RdtBtnIconGame.bflyt)**: `all 12 game icons which make use of the same layout`
             - **N_Icon_12**
                 - **[L_BtnFlc/RdtBtnFullLauncher.bflyt](ResidentMenu-RdtBtnFullLauncher.bflyt)**: `the 13th icon in the gameroot; the 'all apps' button`
