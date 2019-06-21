@@ -1,6 +1,6 @@
 # ResidentMenu's contents
-- HI
-  -jo
+- HudSignal 
+    - jp
 # The most important files in ResidentMenu
 | Filename | Hypothetical full name |
 |------------------------------|---------------------------------|
