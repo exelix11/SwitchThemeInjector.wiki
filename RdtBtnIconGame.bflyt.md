@@ -4,9 +4,24 @@
         - N_DecideKey
             - N_DecideTouch
                 - P_BtnBase
-                - P_BtnBase
-                - P_BtnBase
-                - P_BtnBase
-                - P_BtnBase
+                - P_IconGame
+                - P_Blank
+                    - L_Loading
+                - N_Suspend
+                    - N_SuspendPos
+                        - N_TextPos
+                            - P_Suspend_00
+                            - T_Suspend
+                        - P_account_[03-00]
+                - _N_DL_
+                - P_BtnDecideKey
+                - P_BtnTouch
+                - P_InnerCursor
+                - N_BtnFocusKey
+                    - [UF_Cursor/Cursor3.bflyt](ResidentMenu-Cursor3.bflyt)
+                - P_EffectDecide
+                - N_Promotion
+                    - [L_Promotion/RdtIconPromotion.bflyt](ResidentMenu-RdtIconPromotion.bflyt)
 - N_Tip
     - [RdtBalloon.bflyt](ResidentMenu-RdtBalloon.bflyt)
+- B_Hit
