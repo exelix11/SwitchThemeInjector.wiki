@@ -1,6 +1,10 @@
 **Welcome to the SwitchThemeInjector wiki!**
 
-Here you can find info on a few of the system titles which can be themed:
+Theme installer features:
+- [Theme providers](https://github.com/exelix11/SwitchThemeInjector/wiki/Theme-providers)
+- [Homebrew menu file associations](https://github.com/exelix11/SwitchThemeInjector/wiki/Homebrew-menu-file-associations)
+
+Info on the system titles which can be themed:
 * ~[common](common.szs)~
 * [Home menu - ResidentMenu](ResidentMenu.szs)
 * ~[All apps - Flaunch](Flaunch.szs)~
