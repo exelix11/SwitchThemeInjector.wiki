@@ -11,3 +11,6 @@ Info on the system titles which can be themed:
 * ~[Lockscreen - Entrance](Entrance.szs)~
 * ~[Settings - Option](Option.szs)~
 * ~[Userpage - myPage](myPage.szs)~
+
+Breaking changes with firmware updates:
+- [Firmware 11.0](Firmware11.0)
