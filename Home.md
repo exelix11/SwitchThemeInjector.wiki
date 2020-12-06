@@ -13,4 +13,4 @@ Info on the system titles which can be themed:
 * ~[Userpage - myPage](myPage.szs)~
 
 Breaking changes with firmware updates:
-- [Firmware 11.0](Firmware11.0)
+- [Firmware 11.0](Breaking-changes-with-firmware-11.0)
