@@ -1,16 +1,11 @@
 **Welcome to the SwitchThemeInjector wiki!**
 
-Theme installer features:
+## NXTheme Installer features:
 - [Theme providers](https://github.com/exelix11/SwitchThemeInjector/wiki/Theme-providers)
 - [Homebrew menu file associations](https://github.com/exelix11/SwitchThemeInjector/wiki/Homebrew-menu-file-associations)
 
-Info on the system titles which can be themed:
-* ~[common](common.szs)~
-* [Home menu - ResidentMenu](ResidentMenu.szs)
-* ~[All apps - Flaunch](Flaunch.szs)~
-* ~[Lockscreen - Entrance](Entrance.szs)~
-* ~[Settings - Option](Option.szs)~
-* ~[Userpage - myPage](myPage.szs)~
+## Layout documentation
+Menu documentation and examples have been moved to [LayoutDocs](https://themezernx.github.io/LayoutDocs)
 
-Breaking changes with firmware updates:
+## List of breaking changes:
 - [Firmware 11.0](Breaking-changes-with-firmware-11.0)
