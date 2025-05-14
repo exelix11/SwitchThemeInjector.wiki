@@ -9,3 +9,4 @@ Menu documentation and examples have been moved to [LayoutDocs](https://themezer
 
 ## List of breaking changes:
 - [Firmware 11.0](Breaking-changes-with-firmware-11.0)
+- [Firmware 20.0](Breaking-changes-with-firmware-20.0)
